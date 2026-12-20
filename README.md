@@ -57,7 +57,6 @@ Hi, I'm **Pritesh Sangode**, an MCA student at **GH Raisoni College of Engineeri
 | [Weather App](https://priteshsangode.github.io/Weather-App/) | Search for a city and view current weather information. | HTML · CSS · JavaScript · Weather API |
 | [Currency Converter](https://priteshsangode.github.io/EXCHANGEPRO-Currency-Converter/) | Convert currencies using exchange-rate data. | HTML · CSS · JavaScript · API |
 
-> Add the repository links to the projects above when those repositories are public.
 
 ## GitHub stats
 
@@ -85,7 +84,6 @@ Hi, I'm **Pritesh Sangode**, an MCA student at **GH Raisoni College of Engineeri
 
 </div>
 
----
 <div align="center">
 
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif"
